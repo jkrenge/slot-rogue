@@ -1,0 +1,14 @@
+# Compiled Playdate bundle
+*.pdx/
+game.pdx/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+*.code-workspace
+
+# Logs
+/tmp/
+*.log

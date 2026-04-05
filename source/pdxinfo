@@ -1,0 +1,7 @@
+name=Slot Rogue
+author=jkrenge
+description=A roguelike slot machine game
+bundleID=com.jkrenge.slotrogue
+version=0.1.0
+buildNumber=1
+imagePath=images/
